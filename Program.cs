@@ -114,3 +114,67 @@
 
 
 //Console.WriteLine("-----6-----");
+
+//string text = "level";
+//void IsPoindrom(string text)
+//{
+//  char[] chars = text.ToCharArray();
+//  Array.Reverse(chars);
+//    string ters = new string(chars);
+//    bool isSame = false;
+//    if (text.Equals(ters, StringComparison.OrdinalIgnoreCase))
+//    { 
+//        isSame = true;
+//        Console.WriteLine("Polindromdur");
+//    }
+//   else
+//        Console.WriteLine("polindrom deyil");
+//}
+
+//IsPoindrom(text);
+
+
+
+//Console.WriteLine("-----7-----");
+
+//int[] nums1 = { 2, 4, 6, 8 };
+//int[] nums2 = { 2, 4, 6, 8 };
+
+
+//void CheckMassiv(int[] arr, int[] arr1)
+//{
+//    bool isSame = false;
+
+//    if (isSame = arr.SequenceEqual(arr1))
+//    {
+//        isSame = true;
+//        Console.WriteLine("eynidir");
+//    }
+//    else
+//    {
+//        Console.WriteLine("eyni deyil");
+//    }
+//}
+//CheckMassiv(nums1, nums2);
+
+
+//Console.WriteLine("-----8-----");
+//int[] arr = { -4, 8, -2, 15, 0, -7, 3 };
+
+//void Function()
+//{
+//    int[] nums = { -4, 8, -2, 15, 0, -7, 3 };
+//    int[] musbet = Array.FindAll(nums, x => x > 0);
+//    int[] menfi = Array.FindAll(nums, x => x < 0);
+
+//    foreach (int i in musbet)
+//    {
+//        Console.WriteLine(i);
+//    }
+//    Console.WriteLine(" ");
+//    foreach (int i in menfi)
+//    {
+//        Console.WriteLine(i);
+//    }
+//}
+//Function();
