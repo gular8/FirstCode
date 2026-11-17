@@ -99,7 +99,7 @@
 //                ededler[i] = 0;
 //            }
 //            else
-//                Console.WriteLine(".");
+//               ededler[i]= arr[i];
 
 //    }
 
